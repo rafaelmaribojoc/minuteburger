@@ -1,0 +1,8 @@
+{
+  "name": "MinuteBurger B1T1",
+  "description": "A modern, high-impact single-page website for a MinuteBurger franchisee in the Philippines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
